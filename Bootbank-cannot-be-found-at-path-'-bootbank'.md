@@ -34,8 +34,47 @@ Again, you can retrieve useful informations from "Active Health System Logs" on 
 ![](https://andreoidb64.github.io/img/vmware0003.png)
 <br>
 <br>
-I've open a support case to the vendor (HPE) but, after a long queue of email, phone call, and tons of firmware and software upgrades that didn't solve the issue, I give up to find a resolution of the problem.
+This is a very nice solution for esxi system because the OS is very small and most of space of a large traditional hard drive would be wasted.
+<br> You can save money and have data redundancy through a mirrored RAID 1 configuration on a small dual ­microSD card module. Just connect the module to the internal USB port and install ESXi as usual!
+<br>
+<br>
+Unluckily, in my case, I've got a trouble...
+<br>
+<br>
+I've open a support case to the vendor (HPE) but, after a long queue of email, phone calls, and tons of firmware and software upgrades that didn't solve the issue, I give up to find a resolution of the problem :(
+<br>
+The remaining solution is to perform the following workaround steps:
 
+1. **Moved guests to other hosts**.
+1. **Power off the failed host**.
+1. **Restart host**.
+1. **!!! Host lost sync with the cluster. !!!**
+1. **Remove host from cluster**.
+1. **Connect to single host**.
+1. **Remove _zombi guests_ from local inventory (guests already moved to good cluster host, but the vmotion notification has not been saved to the configuration of affected host due to the USB failure)**.
+1. **Re-add the host to cluster**.
 
+<br>
+Finally, few weeks ago, I found the following HPE advisory with the acknowledge of the issue:
 
- 
+[http://h20564.www2.hpe.com/hpsc/doc/public/display?docId=emr_na­c05369827](http://h20564.www2.hpe.com/hpsc/doc/public/display?docId=emr_na­c05369827)
+
+<code>
+SUPPORT COMMUNICATION ­CUSTOMER ADVISORY
+Document ID: c05369827
+Version: 1
+Advisory: (Revision) HPE Flash Media Devices ­ When Utilizing an HP Dual 8GB microSD Enterprise Midline USB Kit On An HPE ProLiant Server Running VMware ESXi, A Memory Corruption And All Paths Down Situation May Be Experienced
+</code>
+<br>
+
+The affected device have **P/N=741281-001** or **P/N=741281-002** and they <u>should be replaced</u> with **_P/N=741281-003_** (provided at no charge).
+<br>
+
+![](https://andreoidb64.github.io/img/vmware0004.png)
+<br>
+<br>
+The article says also that it's not necessary to reinstall the Operating System when replacing the Dual 8GB microSD Enterprise Midline USB Kit. It is only necessary to move the existing microSD Cards to the new dongle.
+<br>
+<br>
+Honestly I preferred to replace also the microSD ... (see next article: )
+

@@ -35,7 +35,8 @@ Again, you can retrieve useful informations from "Active Health System Logs" on 
 <br>
 <br>
 This dongle is a very nice solution for esxi system because the OS is very small and most of space of a large traditional hard drive would be simply wasted.
-<br> You can save money and have data redundancy through a mirrored RAID 1 configuration on a small dual ­microSD card module. Just connect the module to the internal USB port and install ESXi as usual!
+<br> You can save money and have data redundancy through a mirrored RAID 1 configuration on a small dual ­microSD card module.
+<br>Just connect the module to the internal USB port and install ESXi as usual!
 <br>
 <br>
 Unluckily, in my case, I've got a trouble...
@@ -77,4 +78,3 @@ The article says also that it's not necessary to reinstall the Operating System 
 <br>
 <br>
 Honestly, I preferred to replace also the microSD ... (see next article: )
-

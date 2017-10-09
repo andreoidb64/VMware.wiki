@@ -11,9 +11,9 @@ Have you ever seen this error host alarm on your vSphere client console?
 Yeah, you have an issue, but the host is still working, so ... first of all ... NO PANIC!
 <br>
 <br>
-The message says that the OS (esxi) boot storage is not responding. This means that your configuration changes will not be commit to the host and they will not be available on next boot.
+The message says that the OS (esxi) boot storage is not responding. This means that configuration changes will not be commit to the host and they will not be available on next boot.
 <br>
-In other terms, if you simply don't change anything on the vSphere configuration, you will not have further issue on next reboot.
+In other terms, if you simply don't change anything on the vSphere configuration, you will not have further issue on next reboot!
 <br>
 <br>
 Now, you should <u>move the active VMs</u> to other working host(s) before to analyze/repair the trouble.
@@ -34,7 +34,7 @@ Again, you can retrieve useful informations from "Active Health System Logs" on 
 ![](https://andreoidb64.github.io/img/vmware0003.png)
 <br>
 <br>
-This is a very nice solution for esxi system because the OS is very small and most of space of a large traditional hard drive would be wasted.
+This dongle is a very nice solution for esxi system because the OS is very small and most of space of a large traditional hard drive would be simply wasted.
 <br> You can save money and have data redundancy through a mirrored RAID 1 configuration on a small dual ­microSD card module. Just connect the module to the internal USB port and install ESXi as usual!
 <br>
 <br>
@@ -55,7 +55,7 @@ The remaining solution is to perform the following workaround steps:
 1. **Re-add the host to cluster**.
 
 <br>
-Finally, few weeks ago, I found the following HPE advisory with the acknowledge of the issue:
+Finally, few weeks ago, I found the following HPE bulletin with the acknowledge of the issue:
 
 [http://h20564.www2.hpe.com/hpsc/doc/public/display?docId=emr_na­c05369827](http://h20564.www2.hpe.com/hpsc/doc/public/display?docId=emr_na­c05369827)
 
@@ -76,5 +76,5 @@ The affected device have **P/N=741281-001** or **P/N=741281-002** and they <u>sh
 The article says also that it's not necessary to reinstall the Operating System when replacing the Dual 8GB microSD Enterprise Midline USB Kit. It is only necessary to move the existing microSD Cards to the new dongle.
 <br>
 <br>
-Honestly I preferred to replace also the microSD ... (see next article: )
+Honestly, I preferred to replace also the microSD ... (see next article: )
 

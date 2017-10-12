@@ -26,8 +26,11 @@ For instance, using "dmesg" you will see that the trouble is related to USB devi
 
 ![](https://andreoidb64.github.io/img/vmware0001.png)
 <br>
+<br>Again, you can retrieve useful informations from "Integrated Management Log" on the iLO server console.
 <br>
-Again, you can retrieve useful informations from "Active Health System Logs" on the iLO server console.
+
+![](https://andreoidb64.github.io/img/vmware0003a.png)
+<br>
 <br>In my case I found a trouble related to "HP Dual 8GB MicroSD EM USB Kit" (P/N=741281-001):
 <br>
 

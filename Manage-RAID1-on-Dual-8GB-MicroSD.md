@@ -12,7 +12,6 @@ Mark your SD old cards (1 and 2) using a pencil before to proceed, in order to r
 <br>
 <br>
 (Optional) Make a backup of the old SD cards using a linux box - scrubble your toolbox for a USB portable distro like TinyCore, Knoppix, Slax, Puppy ... - then use the "dd" command e.g.:
-<br>
 
 <code># dd if=/dev/sdX |gzip > BackupSD1.dd.gz</code>
 

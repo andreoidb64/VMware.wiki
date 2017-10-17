@@ -1,6 +1,6 @@
 # Manage RAID1 on Dual 8GB MicroSD
 <br>
-First of all, check the system ROM version:
+Should you replace a defective device "HP Dual 8GB microSD", saving your OS setup instead of perform a fresh new setup, first of all, you must check the system ROM version:
 <br>
 
 ![](https://andreoidb64.github.io/img/vmware0005.png)
@@ -8,10 +8,10 @@ First of all, check the system ROM version:
 You should have the version <b>v2.20</b> or later.
 <br>
 <br>
-Mark your SD old cards (1 and 2) in order to remember the original slot position.
+Mark your SD old cards (1 and 2) using a pencil before to proceed, in order to remember the original slot position.
 <br>
 <br>
-(Optional) Make a backup of the old SD cards using a linux box and "dd" command e.g.:<code># dd if=/dev/sdx |gzip > BackupSD1.dd.gz</code>
+(Optional) Make a backup of the old SD cards using a linux box - scrubble your toolbox for a USB portable distro like TinyCore, Knoppix, Slax, Puppy ... - then use the "dd" command e.g.:<code># dd if=/dev/sdX |gzip > BackupSD1.dd.gz</code>
 
 <br>Replace one SD of the _NEW Dual 8GB MicroSD_ with the old SD card e.g.:
 
@@ -36,12 +36,12 @@ Mark your SD old cards (1 and 2) in order to remember the original slot position
 1. Reboot the server.
 1. Upon reboot, the device will be reconfigured and your original boot option will appear.
 
-<br>Wait util the sync is completed:
+<br>Wait until the sync is completed and the drive status changes from "degraded" to "OK":
 
 ![](https://andreoidb64.github.io/img/vmware0006.png)
 <br>
 
-<br>Then shutdown the server and replace the old SD:
+<br>Then shutdown the server and replace the old SD with the new one:
 
 <code>
 
@@ -54,6 +54,17 @@ Mark your SD old cards (1 and 2) in order to remember the original slot position
 <br>Repeat the steps 1 to 10 as above.
 <br>
 <br>
+Once all new devices are set, open a ssh connection to the system and check partition table and volumes using "partedUtil" and "dosfsck" commands.
+
+Other useful commands:
+<br>$ esxcfg-mpath –l
+<br>$ ls -al /dev/disks/
+
+
+
+ 
+
+
 
 
 

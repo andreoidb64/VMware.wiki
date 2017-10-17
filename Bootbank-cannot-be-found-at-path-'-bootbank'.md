@@ -49,7 +49,7 @@ I've open a support case to the vendor (HPE) but, after a long queue of email, p
 <br>
 The remaining solution is to perform the following workaround steps:
 
-1. **Moved guests to other hosts**.
+1. **Move guests to other hosts**.
 1. **Power off the failed host**.
 1. **Restart host**.
 1. **!!! Host lost sync with the cluster. !!!**

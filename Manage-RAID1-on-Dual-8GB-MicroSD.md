@@ -11,7 +11,10 @@ You should have the version <b>v2.20</b> or later.
 Mark your SD old cards (1 and 2) using a pencil before to proceed, in order to remember the original slot position.
 <br>
 <br>
-(Optional) Make a backup of the old SD cards using a linux box - scrubble your toolbox for a USB portable distro like TinyCore, Knoppix, Slax, Puppy ... - then use the "dd" command e.g.:<code># dd if=/dev/sdX |gzip > BackupSD1.dd.gz</code>
+(Optional) Make a backup of the old SD cards using a linux box - scrubble your toolbox for a USB portable distro like TinyCore, Knoppix, Slax, Puppy ... - then use the "dd" command e.g.:
+<br>
+
+<code># dd if=/dev/sdX |gzip > BackupSD1.dd.gz</code>
 
 <br>Replace one SD of the _NEW Dual 8GB MicroSD_ with the old SD card e.g.:
 

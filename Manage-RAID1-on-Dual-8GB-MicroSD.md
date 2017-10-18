@@ -69,14 +69,17 @@ A simple way to discover the device name where the esxi OS is installed, would b
 
 ![](https://andreoidb64.github.io/img/vmware0007.png)
 <br>
+<br>This will return the device partition name among other informations.
+<br>Now you're able to retrieve the name of device and partitions, simply listing the "/dev/disks" filesystem:
 
-This will return the device partition among other informations.
+![](https://andreoidb64.github.io/img/vmware0008.png)
+<br>
+
 
 
 Other useful commands:
 <br>$ esxcfg-mpath –l
 <br>$ ls -al /dev/disks/
-
 
 
  

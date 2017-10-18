@@ -56,7 +56,22 @@ Mark your SD old cards (1 and 2) using a pencil before to proceed, in order to r
 <br>Repeat the steps 1 to 10 as above.
 <br>
 <br>
-Once all new devices are set, open a ssh connection to the system and check partition table and volumes using "partedUtil" and "dosfsck" commands.
+Once all new devices are set, I suggest you to open a ssh connection to esxi os in order to check volumes and partition table.
+<br>
+<br>
+First of all, you should identify the device names as known by the operating system. There are different ways to do this on linux-based os, but esxi has some limitations compared to the usual linux set of commands.
+<br>
+<br>
+For instance, common base linux commands such as "mount" or "blkid" are not available on esxi because of architectural differences; also the "/proc" filesystem has a special structure. Even if most of OS informations are available, the way to gain thems could not be standard compared to std linux OS.
+<br>
+<br>
+A simple way to discover the device name where the esxi OS is installed, would be to use "vmkfstools -P /bootbank" command:
+
+![](https://andreoidb64.github.io/img/vmware0007.png)
+<br>
+
+This will return the device partition among other informations.
+
 
 Other useful commands:
 <br>$ esxcfg-mpath –l

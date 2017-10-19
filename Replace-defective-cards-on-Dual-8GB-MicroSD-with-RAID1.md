@@ -1,4 +1,4 @@
-# Manage RAID1 on Dual 8GB MicroSD
+# Replace defective cards on Dual 8GB MicroSD with RAID1
 <br>
 Should you replace a defective device "HP Dual 8GB microSD", saving your OS setup instead of perform a fresh new setup, first of all, you must check the system ROM version:
 <br>
@@ -74,17 +74,27 @@ A simple way to discover the device name where the esxi OS is installed, would b
 
 ![](https://andreoidb64.github.io/img/vmware0008.png)
 <br>
+<br>The command "**partedUtil**" is commonly used to manage the esxi GPT partitions table.
+The partedUtil command line only is supported for disk partitioning from ESXi 5.x.
+<br> NOTE: The command line utility "fdisk" does not work with LUNs formatted with VMFS5. The command is still available but you can safely use for OS disk only with "-l" option (list disk partitions).
+<br>
+<br>Run "**partedUtil**" without parameters to retrieve the lists of available arguments:
 
+![](https://andreoidb64.github.io/img/vmware0009.png)
+<br>
+<br>Run the command "partedUtil get _DeviceName_" to identify the MSDOS volumes:
 
+<code>
+# partedUtil get /dev/disks/mpx.vmhba32:C0:T0:L0
+</code>
 
-Other useful commands:
-<br>$ esxcfg-mpath –l
-<br>$ ls -al /dev/disks/
+<br>(Should you see errors in partition table geometry, use the "fix" option):
 
+<code>
+# partedUtil fix /dev/disks/mpx.vmhba32:C0:T0:L0
+</code>
 
- 
+<br>Finally, check the MSDOS volume(s) using the command "dosfsck -a -w _PartitionName_":
 
-
-
-
+![](https://andreoidb64.github.io/img/vmware0010.png)
 

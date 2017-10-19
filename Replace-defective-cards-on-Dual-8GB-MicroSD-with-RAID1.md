@@ -1,6 +1,6 @@
 # Replace defective cards on Dual 8GB MicroSD with RAID1
 <br>
-Should you replace a defective device "HP Dual 8GB microSD", saving your OS setup instead of perform a fresh new setup, first of all, you must check the system ROM version:
+Should you like to replace a defective device "HP Dual 8GB microSD", saving your OS setup instead of perform a fresh new setup, first of all, you must check the system ROM version:
 <br>
 
 ![](https://andreoidb64.github.io/img/vmware0005.png)

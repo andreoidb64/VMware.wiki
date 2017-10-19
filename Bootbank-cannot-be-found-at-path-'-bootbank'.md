@@ -80,4 +80,4 @@ The affected device have **P/N=741281-001** or **P/N=741281-002** and they <u>sh
 The article says also that it's not necessary to reinstall the Operating System when replacing the Dual 8GB microSD Enterprise Midline USB Kit. It is only necessary to move the existing microSD Cards to the new dongle.
 <br>
 <br>
-Honestly, I preferred to replace also the microSD ... (see next article: )
+Honestly, I preferred to replace also the microSD ... see next article: [Replace defective cards on Dual 8GB MicroSD with RAID1](https://github.com/andreoidb64/VMware/wiki/Replace-defective-cards-on-Dual-8GB-MicroSD-with-RAID1)

@@ -89,6 +89,10 @@ The partedUtil command line only is supported for disk partitioning from ESXi 5.
 # partedUtil get /dev/disks/mpx.vmhba32:C0:T0:L0
 </code>
 
+![](https://andreoidb64.github.io/img/vmware0010.png)
+<br>
+<br>
+
 <br>(Should you see errors in partition table geometry, use the "fix" option):
 
 <code>

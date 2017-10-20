@@ -78,7 +78,6 @@ A simple way to discover the device name where the esxi OS is installed, would b
 [Using the partedUtil command line utility on ESXi and ESX](https://kb.vmware.com/kb/1036609) )
 The partedUtil command line only is supported for disk partitioning from ESXi 5.x.
 <br> NOTE: The command line utility "fdisk" does not work with LUNs formatted with VMFS5. The command is still available but you can safely use for OS disk only with "-l" option (list disk partitions).
-<br>
 
 ![](https://andreoidb64.github.io/img/vmware0008a.png)
 <br>

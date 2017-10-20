@@ -106,5 +106,5 @@ The partedUtil command line only is supported for disk partitioning from ESXi 5.
 
 ![](https://andreoidb64.github.io/img/vmware0010.png)
 
-
+![](https://andreoidb64.github.io/img/vmware0008a.png)
 

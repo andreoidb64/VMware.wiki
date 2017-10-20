@@ -88,15 +88,15 @@ The partedUtil command line only is supported for disk partitioning from ESXi 5.
 <code>
 # partedUtil get /dev/disks/mpx.vmhba32:C0:T0:L0
 </code>
+<br>
 
 ![](https://andreoidb64.github.io/img/vmware0010.png)
 <br>
 <br>
-
-<br>(Should you see errors in partition table geometry, use the "fix" option):
+(Should you see errors in partition table geometry, use the "fix" or "fixGpt" option):
 
 <code>
-# partedUtil fix /dev/disks/mpx.vmhba32:C0:T0:L0
+# partedUtil fixGpt /dev/disks/mpx.vmhba32:C0:T0:L0
 </code>
 
 <br>Finally, check the MSDOS volume(s) using the command "dosfsck -a -w _PartitionName_":

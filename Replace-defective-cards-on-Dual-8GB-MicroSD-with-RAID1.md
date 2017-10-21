@@ -88,13 +88,12 @@ The partedUtil command line only is supported for disk partitioning from ESXi 5.
 <br>
 <br>Run the command "partedUtil getptbl _DeviceName_" to identify the MSDOS volumes:
 
-<code>
-# partedUtil getptbl /dev/disks/mpx.vmhba32:C0:T0:L0
-</code>
-<br>
-<br>
-
 ![](https://andreoidb64.github.io/img/vmware0010.png)
+<br>
+<br>The highlighted GUIDS in above pictures (called "Basic Data" in human readable language) contains MSDOS partitions.
+<br>To get the full list of GUIDS vs "Partition Type" description, just run "partedUtil showGuids":
+
+![](https://andreoidb64.github.io/img/vmware0011.png)
 <br>
 <br>
 (Should you see errors in partition table geometry, use the "fix" or "fixGpt" option):

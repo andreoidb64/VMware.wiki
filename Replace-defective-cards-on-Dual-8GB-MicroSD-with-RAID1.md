@@ -102,9 +102,12 @@ The partedUtil command line only is supported for disk partitioning from ESXi 5.
 # partedUtil fixGpt /dev/disks/mpx.vmhba32:C0:T0:L0
 </code>
 
-<br>Finally, check the MSDOS volume(s) using the command "dosfsck -a -w _PartitionName_":
+<br>Finally, check the MSDOS volume(s) using the command "dosfsck". Here is the list of available option:
 
-![](https://andreoidb64.github.io/img/vmware0010.png)
+![](https://andreoidb64.github.io/img/vmware0012.png)
 
 
+<br>Here is an example of "dosfsck" session:
+
+![](https://andreoidb64.github.io/img/vmware0013.png)
 
